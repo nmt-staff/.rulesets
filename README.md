@@ -224,7 +224,7 @@ Before merging a README, verify:
 
 ## 8. Exceptions
 
-- **Monorepo sub-READMEs** (e.g. `QuantumToDo-Win-App`, `QuantumToDo-Web-Client`, `QuantumToDo-Server-Side`) may reference each other by name instead of repeating shared setup. The parent README should link to them.
+- **Monorepo sub-READMEs** (e.g. `Quantise-Win-App`, `Quantise-Web-Client`, `Quantise-Server-Side`) may reference each other by name instead of repeating shared setup. The parent README should link to them.
 - **Internal-only services** may omit the "Quick Start (mock)" section if no mock mode exists.
 - **Libraries** (no runnable service) replace "Running" with "Usage" and show code examples instead of shell commands.
 - **Frontend-only projects** may omit the "Database" section but must still document `API_BASE_URL` / `VITE_API_ORIGIN`.
